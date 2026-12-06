@@ -438,3 +438,43 @@ a {
     outline: 3px solid #f59e0b;
     outline-offset: 4px;
 }
+
+
+/* FAQ Section */
+.faq-section {
+    background: #ffffff;
+}
+
+.faq-list {
+    max-width: 750px;
+    margin: auto;
+}
+
+.faq-item {
+    padding: 20px;
+    margin-bottom: 14px;
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #172033;
+}
+
+.faq-item summary:hover {
+    color: #4169e1;
+}
+
+.faq-item p {
+    margin-top: 14px;
+    color: #778195;
+    font-size: 14px;
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid #4169e1;
+    outline-offset: 5px;
+}
